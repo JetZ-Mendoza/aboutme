@@ -3,35 +3,941 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Portfolio - Home</title>
+  <title>Mark Jester C. Mendoza | Computer Engineering Portfolio</title>
+  <meta name="description" content="Portfolio of Mark Jester C. Mendoza — Computer Engineering student at De La Salle University, Director of Development at AWS Archer's Cloud Club, and software &amp; systems builder.">
+  <meta name="theme-color" content="#76B900">
+  <meta property="og:title" content="Mark Jester C. Mendoza | Computer Engineering Portfolio">
+  <meta property="og:description" content="Computer Engineering student at DLSU Manila bridging software engineering, AWS cloud infrastructure, embedded systems, and technical leadership.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <noscript>
+    <style>
+      .reveal { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
 </head>
 <body>
-  <header>
-    <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="main.html">Portfolio</a></li>
-        <li><a href="resume.html">Resume</a></li>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="scroll-progress" aria-hidden="true"></div>
 
-      </ul>
-    </nav>
+  <!-- Sticky Glassmorphic Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Mark Jester Mendoza Home">
+        <span class="brand-mark">JM</span>
+        <span>Jester Mendoza<span class="brand-sub">//CpE</span></span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="#about" data-nav="about">About</a></li>
+          <li><a href="#skills" data-nav="skills">Skills</a></li>
+          <li><a href="#projects" data-nav="projects">Projects</a></li>
+          <li><a href="#experience" data-nav="experience">Experience</a></li>
+          <li><a href="#education" data-nav="education">Education</a></li>
+          <li><a href="#contact" data-nav="contact">Contact</a></li>
+          <li><a href="resume.html" class="nav-resume-btn">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <section id="hero" class="hero">
-    <div class="hero-content" data-aos="zoom-in">
-      <h1>Mark Jester C. Mendoza</h1>
-      <p>Computer Engineer Student</p> <br>
-      <p><span id="typing"></span></p> <br>
-      <div class="proceed-section">
-      <a href="main.html" class="proceed-button">Proceed to My Portfolio →</a>
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-inner">
+        <div class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Actively Seeking Software Engineering &amp; IT Project Coordination Internships</span>
+        </div>
+
+        <h1 class="hero-title">
+          Mark Jester C. <span class="accent">Mendoza</span>
+        </h1>
+
+        <div class="hero-terminal" aria-live="polite">
+          <span class="terminal-prompt">&gt;_</span>
+          <span class="terminal-prefix">BS Computer Engineering @ DLSU //</span>
+          <span id="typing">Software &amp; Systems Engineering</span>
+        </div>
+
+        <p class="hero-summary">
+          Computer Engineering student at <strong>De La Salle University</strong> with leadership experience
+          as <strong>Director of Development</strong> at AWS Archer's Cloud Club and <strong>AVP for Logistics</strong>
+          at DLSU ACCESS. I build robotics, enterprise networks, and full-stack software solutions tailored
+          to real user needs.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            <span>Explore Projects</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="resume.html" class="btn btn-secondary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+            <span>Resume &amp; CV</span>
+          </a>
+
+          <div class="hero-socials" aria-label="Social Links">
+            <a href="https://github.com/JetZ-Mendoza/" target="_blank" rel="noopener noreferrer" class="icon-pill" aria-label="GitHub Profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0.5C5.37 0.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.6-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63 0.5 12 0.5z"/>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/mark-jester-mendoza-a9413033a/" target="_blank" rel="noopener noreferrer" class="icon-pill" aria-label="LinkedIn Profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+              </svg>
+            </a>
+            <a href="mailto:markjeztercm@gmail.com" class="icon-pill" aria-label="Send Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="telemetry-grid">
+          <div class="telemetry-item">
+            <div class="telemetry-value">BS CpE '27</div>
+            <div class="telemetry-label">De La Salle University</div>
+          </div>
+          <div class="telemetry-item">
+            <div class="telemetry-value">6 Builds</div>
+            <div class="telemetry-label">Robotics · Infra · Apps</div>
+          </div>
+          <div class="telemetry-item">
+            <div class="telemetry-value">25+ Tools</div>
+            <div class="telemetry-label">Python · PERN · AWS · Cisco</div>
+          </div>
+          <div class="telemetry-item">
+            <div class="telemetry-value">IBM AI Cert</div>
+            <div class="telemetry-label">Dec 2025 · Fundamentals</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">01 // System Profile</div>
+          <h2 class="section-title">Bridging Hardware, Cloud &amp; Software</h2>
+          <div class="section-rule"></div>
+        </div>
+
+        <div class="about-layout">
+          <div class="nv-card about-story reveal">
+            <p>
+              I'm a <strong>Computer Engineering undergraduate at De La Salle University</strong> who enjoys
+              understanding how systems work under the hood—from embedded hardware and network topologies to
+              cloud infrastructure and user-facing applications.
+            </p>
+            <p>
+              Through leadership roles as <strong>Director of Development at AWS Archer's Cloud Club</strong>
+              and former <strong>Assistant Vice President for Logistics at DLSU ACCESS</strong>, I've collaborated
+              across multidisciplinary teams, built end-to-end projects, and managed technical operations under
+              high-pressure event environments.
+            </p>
+            <p>
+              I'm actively seeking an <strong>internship in Software Engineering or IT Project Coordination</strong>
+              where I can apply my technical skills—from Raspberry Pi 5 robotics and PERN/Flask web stacks to
+              multi-layer enterprise networking—alongside my leadership experience to drive real results.
+            </p>
+          </div>
+
+          <div class="about-pillars">
+            <article class="nv-card pillar-card reveal">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3>Software &amp; Application Engineering</h3>
+                <p>Developing full-stack and desktop applications with Python, Flask, PERN Stack, Java, JavaFX, C++, PHP, and SQL tailored to real user workflows.</p>
+              </div>
+            </article>
+
+            <article class="nv-card pillar-card reveal">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Cloud, Linux &amp; Virtualization</h3>
+                <p>Deploying cloud and lab environments with Basic AWS Services, Linux, Proxmox VE, VirtualBox, Tailscale VPN, and Git workflows.</p>
+              </div>
+            </article>
+
+            <article class="nv-card pillar-card reveal">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <line x1="9" y1="1" x2="9" y2="4"></line>
+                  <line x1="15" y1="1" x2="15" y2="4"></line>
+                  <line x1="9" y1="20" x2="9" y2="23"></line>
+                  <line x1="15" y1="20" x2="15" y2="23"></line>
+                  <line x1="20" y1="9" x2="23" y2="9"></line>
+                  <line x1="20" y1="14" x2="23" y2="14"></line>
+                  <line x1="1" y1="9" x2="4" y2="9"></line>
+                  <line x1="1" y1="14" x2="4" y2="14"></line>
+                </svg>
+              </div>
+              <div>
+                <h3>Embedded Systems &amp; Networking</h3>
+                <p>Configuring Raspberry Pi 5 hardware, WebRTC/WebSocket telemetry, VLANs, and multi-layer campus networks in Cisco Packet Tracer, Wireshark, and GNS3.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">02 // Architecture &amp; Stack</div>
+          <h2 class="section-title">Technical Capabilities</h2>
+          <div class="section-rule"></div>
+          <p class="section-lead">Filter by engineering domain to explore my languages, cloud tooling, hardware/networking stack, and leadership capabilities.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Domains</button>
+          <button type="button" class="filter-btn" data-filter="languages" aria-pressed="false">Languages &amp; Frameworks</button>
+          <button type="button" class="filter-btn" data-filter="cloud" aria-pressed="false">Cloud &amp; Systems</button>
+          <button type="button" class="filter-btn" data-filter="hardware" aria-pressed="false">Embedded &amp; Networking</button>
+          <button type="button" class="filter-btn" data-filter="leadership" aria-pressed="false">Leadership &amp; Core</button>
+        </div>
+
+        <div class="skills-grid">
+          <article class="nv-card skill-group reveal" data-skill-category="languages">
+            <div class="skill-group-head">
+              <h3 class="skill-group-title">Languages &amp; Web Stack</h3>
+              <span class="skill-group-tag">09 TOOLS</span>
+            </div>
+            <ul class="skill-chips">
+              <li class="skill-chip">Python</li>
+              <li class="skill-chip">Java</li>
+              <li class="skill-chip">C++</li>
+              <li class="skill-chip">SQL</li>
+              <li class="skill-chip">PHP</li>
+              <li class="skill-chip">JavaFX</li>
+              <li class="skill-chip">MATLAB</li>
+              <li class="skill-chip">Flask</li>
+              <li class="skill-chip">PERN Stack</li>
+            </ul>
+          </article>
+
+          <article class="nv-card skill-group reveal" data-skill-category="cloud">
+            <div class="skill-group-head">
+              <h3 class="skill-group-title">Cloud, Linux &amp; Virtualization</h3>
+              <span class="skill-group-tag">09 TOOLS</span>
+            </div>
+            <ul class="skill-chips">
+              <li class="skill-chip">Basic AWS Services</li>
+              <li class="skill-chip">Cloud Computing</li>
+              <li class="skill-chip">Linux</li>
+              <li class="skill-chip">Git</li>
+              <li class="skill-chip">VirtualBox</li>
+              <li class="skill-chip">Virtual Machines</li>
+              <li class="skill-chip">Proxmox VE</li>
+              <li class="skill-chip">Tailscale VPN</li>
+              <li class="skill-chip">Cloudflared</li>
+            </ul>
+          </article>
+
+          <article class="nv-card skill-group reveal" data-skill-category="hardware">
+            <div class="skill-group-head">
+              <h3 class="skill-group-title">Embedded &amp; Networking</h3>
+              <span class="skill-group-tag">13 TOOLS</span>
+            </div>
+            <ul class="skill-chips">
+              <li class="skill-chip">Embedded Systems</li>
+              <li class="skill-chip">Raspberry Pi 5</li>
+              <li class="skill-chip">Networking</li>
+              <li class="skill-chip">VLANs</li>
+              <li class="skill-chip">Cisco Packet Tracer</li>
+              <li class="skill-chip">Wireshark</li>
+              <li class="skill-chip">PuTTY</li>
+              <li class="skill-chip">GNS3</li>
+              <li class="skill-chip">WebRTC</li>
+              <li class="skill-chip">aiortc</li>
+              <li class="skill-chip">WebSockets</li>
+              <li class="skill-chip">AdGuard Home</li>
+              <li class="skill-chip">Firewall Configuration</li>
+            </ul>
+          </article>
+
+          <article class="nv-card skill-group reveal" data-skill-category="leadership">
+            <div class="skill-group-head">
+              <h3 class="skill-group-title">Leadership &amp; Engineering Practice</h3>
+              <span class="skill-group-tag">05 CORE</span>
+            </div>
+            <ul class="skill-chips">
+              <li class="skill-chip">Leadership</li>
+              <li class="skill-chip">Problem-Solving</li>
+              <li class="skill-chip">Adaptability</li>
+              <li class="skill-chip">Network Documentation &amp; Diagramming</li>
+              <li class="skill-chip">Network Troubleshooting</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">03 // Featured Builds</div>
+          <h2 class="section-title">Selected Engineering Projects</h2>
+          <div class="section-rule"></div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Gamified Educational Farming Robot -->
+          <article class="nv-card project-card reveal">
+            <div class="project-media">
+              <div class="project-schematic" role="img" aria-label="Architecture diagram: PS4 and Xbox controllers connected to Raspberry Pi 5 GPIO, communicating via Flask, WebRTC, WebSockets, and Tailscale VPN to the Agrilearn PERN web platform">
+                <svg class="schematic-diagram" viewBox="0 0 400 130" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M98 65 H146" stroke="#76B900" stroke-width="2" stroke-dasharray="4 3"/>
+                  <path d="M254 65 H302" stroke="#9FEF00" stroke-width="2"/>
+                  <polygon points="146,65 138,60 138,70" fill="#76B900"/>
+                  <polygon points="302,65 294,60 294,70" fill="#9FEF00"/>
+                  <polygon points="254,65 262,60 262,70" fill="#76B900"/>
+
+                  <rect x="8" y="34" width="90" height="62" rx="8" fill="#101612" stroke="#76B900" stroke-width="1.5"/>
+                  <text x="53" y="59" text-anchor="middle" fill="#F3F6F4" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PS4 / Xbox</text>
+                  <text x="53" y="76" text-anchor="middle" fill="#8FD400" font-family="JetBrains Mono, monospace" font-size="8.5">Controllers</text>
+
+                  <rect x="148" y="24" width="106" height="82" rx="10" fill="#121A14" stroke="#9FEF00" stroke-width="2"/>
+                  <rect x="158" y="34" width="8" height="8" rx="2" fill="#76B900"/>
+                  <text x="201" y="55" text-anchor="middle" fill="#F3F6F4" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">Raspberry Pi 5</text>
+                  <text x="201" y="72" text-anchor="middle" fill="#9FEF00" font-family="JetBrains Mono, monospace" font-size="8.5">GPIO + Flask</text>
+                  <text x="201" y="88" text-anchor="middle" fill="#A9B4AE" font-family="JetBrains Mono, monospace" font-size="8">WebRTC · WS</text>
+
+                  <rect x="304" y="34" width="88" height="62" rx="8" fill="#101612" stroke="#76B900" stroke-width="1.5"/>
+                  <text x="348" y="59" text-anchor="middle" fill="#F3F6F4" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">Agrilearn</text>
+                  <text x="348" y="76" text-anchor="middle" fill="#8FD400" font-family="JetBrains Mono, monospace" font-size="8.5">PERN Stack</text>
+
+                  <rect x="156" y="112" width="88" height="16" rx="4" fill="#0B0F0C" stroke="rgba(118,185,0,0.45)" stroke-width="1"/>
+                  <text x="200" y="123" text-anchor="middle" fill="#8FD400" font-family="JetBrains Mono, monospace" font-size="7.5">Tailscale VPN</text>
+                </svg>
+                <div class="schematic-caption"><strong>IoT Robotics</strong> // Remote Teleoperation &amp; Web Platform</div>
+              </div>
+              <span class="project-badge">Robotics &amp; IoT // Full-Stack</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">Gamified Educational Farming Robot</h3>
+              </div>
+              <p class="project-desc">
+                An end-to-end robotic farming platform pairing embedded Raspberry Pi 5 hardware control
+                with the interactive &ldquo;Agrilearn&rdquo; educational web application.
+              </p>
+              <ul class="project-highlights">
+                <li>Configured a Raspberry Pi 5 and mapped PlayStation 4 / Xbox game controllers for precise GPIO actuations.</li>
+                <li>Built the &ldquo;Agrilearn&rdquo; educational web platform using the PERN stack and a Python Flask backend control service.</li>
+                <li>Implemented low-latency WebRTC video streaming (aiortc), asynchronous WebSockets, Tailscale VPN, and Cloudflared external access.</li>
+              </ul>
+              <ul class="project-tags">
+                <li>Raspberry Pi 5</li>
+                <li>PERN Stack</li>
+                <li>Flask</li>
+                <li>WebRTC / aiortc</li>
+                <li>Tailscale VPN</li>
+                <li>Cloudflared</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 2: Multi-Layer Campus Network Design -->
+          <article class="nv-card project-card reveal">
+            <div class="project-media">
+              <div class="project-schematic" role="img" aria-label="Network topology diagram: Core, Distribution, and Access layers across 6 VLANs with Layer 3 switching and 0 percent packet loss">
+                <svg class="schematic-diagram" viewBox="0 0 400 130" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M200 40 L125 66" stroke="#9FEF00" stroke-width="1.8"/>
+                  <path d="M200 40 L275 66" stroke="#9FEF00" stroke-width="1.8"/>
+                  <path d="M125 84 L68 106" stroke="#76B900" stroke-width="1.6"/>
+                  <path d="M125 84 L156 106" stroke="#76B900" stroke-width="1.6"/>
+                  <path d="M275 84 L244 106" stroke="#76B900" stroke-width="1.6"/>
+                  <path d="M275 84 L332 106" stroke="#76B900" stroke-width="1.6"/>
+
+                  <rect x="138" y="8" width="124" height="32" rx="7" fill="#121A14" stroke="#9FEF00" stroke-width="2"/>
+                  <text x="200" y="28" text-anchor="middle" fill="#F3F6F4" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">CORE // L3 SWITCH</text>
+
+                  <rect x="65" y="58" width="120" height="28" rx="6" fill="#101612" stroke="#76B900" stroke-width="1.5"/>
+                  <text x="125" y="76" text-anchor="middle" fill="#8FD400" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">Distribution A</text>
+
+                  <rect x="215" y="58" width="120" height="28" rx="6" fill="#101612" stroke="#76B900" stroke-width="1.5"/>
+                  <text x="275" y="76" text-anchor="middle" fill="#8FD400" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">Distribution B</text>
+
+                  <rect x="28" y="102" width="76" height="22" rx="5" fill="#0B0F0C" stroke="rgba(118,185,0,0.5)"/>
+                  <text x="66" y="116" text-anchor="middle" fill="#F3F6F4" font-family="JetBrains Mono, monospace" font-size="8">VLAN 10·20</text>
+                  <rect x="118" y="102" width="76" height="22" rx="5" fill="#0B0F0C" stroke="rgba(118,185,0,0.5)"/>
+                  <text x="156" y="116" text-anchor="middle" fill="#F3F6F4" font-family="JetBrains Mono, monospace" font-size="8">VLAN 30·40</text>
+                  <rect x="206" y="102" width="76" height="22" rx="5" fill="#0B0F0C" stroke="rgba(118,185,0,0.5)"/>
+                  <text x="244" y="116" text-anchor="middle" fill="#F3F6F4" font-family="JetBrains Mono, monospace" font-size="8">VLAN 50·60</text>
+                  <rect x="294" y="102" width="78" height="22" rx="5" fill="#0B0F0C" stroke="#9FEF00"/>
+                  <text x="333" y="116" text-anchor="middle" fill="#9FEF00" font-family="JetBrains Mono, monospace" font-size="8">DNS·HTTP·FTP</text>
+                </svg>
+                <div class="schematic-caption"><strong>0% Packet Loss</strong> // Inter-VLAN Routing &amp; Centralized Services</div>
+              </div>
+              <span class="project-badge">Networking // Enterprise Topology</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">Multi-Layer Campus Network Design</h3>
+              </div>
+              <p class="project-desc">
+                A hierarchical three-tier campus network architecture designed, subnetted, and stress-tested
+                in Cisco Packet Tracer with centralized application services.
+              </p>
+              <ul class="project-highlights">
+                <li>Designed core, distribution, and access layers with structured IP addressing, subnetting, and Layer 2 trunking.</li>
+                <li>Configured Layer 3 switching for inter-VLAN routing across 6 VLANs (Admin, Faculty, Students, Servers, IoT, Wireless) plus DHCP relay.</li>
+                <li>Deployed HTTP, DNS, FTP, and Email services with static external routing, achieving stable connectivity with 0% packet loss.</li>
+              </ul>
+              <ul class="project-tags">
+                <li>Cisco Packet Tracer</li>
+                <li>Layer 3 Switching</li>
+                <li>6 VLANs</li>
+                <li>DHCP Relay</li>
+                <li>0% Packet Loss</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 3: Minecraft Server Administrator -->
+          <article class="nv-card project-card reveal">
+            <div class="project-media">
+              <div class="project-schematic" role="img" aria-label="Infrastructure diagram: Proxmox VE and VPS hosting virtual machines through firewall and port forwarding to a live multiplayer Minecraft server">
+                <svg class="schematic-diagram" viewBox="0 0 400 130" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M118 65 H156" stroke="#76B900" stroke-width="2"/>
+                  <path d="M244 65 H282" stroke="#9FEF00" stroke-width="2"/>
+                  <polygon points="156,65 148,60 148,70" fill="#76B900"/>
+                  <polygon points="282,65 274,60 274,70" fill="#9FEF00"/>
+
+                  <rect x="8" y="28" width="110" height="74" rx="8" fill="#101612" stroke="#76B900" stroke-width="1.5"/>
+                  <text x="63" y="54" text-anchor="middle" fill="#F3F6F4" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">Proxmox VE</text>
+                  <text x="63" y="70" text-anchor="middle" fill="#8FD400" font-family="JetBrains Mono, monospace" font-size="8.5">Local / VPS VMs</text>
+                  <text x="63" y="86" text-anchor="middle" fill="#A9B4AE" font-family="JetBrains Mono, monospace" font-size="8">CPU · RAM Alloc</text>
+
+                  <rect x="158" y="34" width="84" height="62" rx="8" fill="#121A14" stroke="#9FEF00" stroke-width="2"/>
+                  <text x="200" y="59" text-anchor="middle" fill="#F3F6F4" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">Firewall</text>
+                  <text x="200" y="75" text-anchor="middle" fill="#9FEF00" font-family="JetBrains Mono, monospace" font-size="8">Port Forward</text>
+
+                  <rect x="284" y="28" width="108" height="74" rx="8" fill="#101612" stroke="#76B900" stroke-width="1.5"/>
+                  <text x="338" y="54" text-anchor="middle" fill="#F3F6F4" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">MC Server</text>
+                  <text x="338" y="70" text-anchor="middle" fill="#8FD400" font-family="JetBrains Mono, monospace" font-size="8.5">Plugins &amp; Config</text>
+                  <text x="338" y="86" text-anchor="middle" fill="#A9B4AE" font-family="JetBrains Mono, monospace" font-size="8">Uptime Monitor</text>
+                </svg>
+                <div class="schematic-caption"><strong>Virtualized Hosting</strong> // Resource Tuning &amp; Live Operations</div>
+              </div>
+              <span class="project-badge">Infrastructure // Virtualization</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">Minecraft Server Administrator</h3>
+              </div>
+              <p class="project-desc">
+                Personal game-server operations across local hardware, VPS, and Proxmox VE virtualized
+                environments built for reliable multiplayer uptime.
+              </p>
+              <ul class="project-highlights">
+                <li>Provisioned VMs on Proxmox VE and VPS hosts with tuned resource allocation for stable performance.</li>
+                <li>Configured port forwarding, firewall rules, server plugins, and rolling updates for external players.</li>
+                <li>Monitored latency, crash logs, and connectivity issues to maintain smooth, continuous uptime.</li>
+              </ul>
+              <ul class="project-tags">
+                <li>Proxmox VE</li>
+                <li>VPS &amp; VMs</li>
+                <li>Firewall Rules</li>
+                <li>Linux Ops</li>
+                <li>Uptime Monitoring</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 4: Network-Wide DNS Filtering Setup -->
+          <article class="nv-card project-card reveal">
+            <div class="project-media">
+              <div class="project-schematic" role="img" aria-label="Network diagram: Home LAN devices routing DNS queries through AdGuard Home for network-wide ad blocking and traffic monitoring">
+                <svg class="schematic-diagram" viewBox="0 0 400 130" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M112 45 L154 60" stroke="#76B900" stroke-width="1.8"/>
+                  <path d="M112 85 L154 70" stroke="#76B900" stroke-width="1.8"/>
+                  <path d="M254 65 H298" stroke="#9FEF00" stroke-width="2"/>
+                  <polygon points="154,60 145,53 147,62" fill="#76B900"/>
+                  <polygon points="154,70 147,68 145,77" fill="#76B900"/>
+                  <polygon points="298,65 290,60 290,70" fill="#9FEF00"/>
+
+                  <rect x="10" y="28" width="102" height="32" rx="6" fill="#101612" stroke="#76B900" stroke-width="1.4"/>
+                  <text x="61" y="48" text-anchor="middle" fill="#F3F6F4" font-family="JetBrains Mono, monospace" font-size="9">Desktops / LAN</text>
+
+                  <rect x="10" y="70" width="102" height="32" rx="6" fill="#101612" stroke="#76B900" stroke-width="1.4"/>
+                  <text x="61" y="90" text-anchor="middle" fill="#F3F6F4" font-family="JetBrains Mono, monospace" font-size="9">Mobile / IoT</text>
+
+                  <rect x="156" y="28" width="98" height="74" rx="10" fill="#121A14" stroke="#9FEF00" stroke-width="2"/>
+                  <text x="205" y="54" text-anchor="middle" fill="#F3F6F4" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">AdGuard</text>
+                  <text x="205" y="70" text-anchor="middle" fill="#9FEF00" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">Home DNS</text>
+                  <text x="205" y="86" text-anchor="middle" fill="#A9B4AE" font-family="JetBrains Mono, monospace" font-size="7.5">Filter &amp; Logs</text>
+
+                  <rect x="300" y="34" width="90" height="62" rx="8" fill="#101612" stroke="#76B900" stroke-width="1.5"/>
+                  <text x="345" y="59" text-anchor="middle" fill="#F3F6F4" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">Clean Traffic</text>
+                  <text x="345" y="76" text-anchor="middle" fill="#8FD400" font-family="JetBrains Mono, monospace" font-size="8">Ads Blocked</text>
+                </svg>
+                <div class="schematic-caption"><strong>Local DNS Resolver</strong> // Ad-Blocking &amp; Query Telemetry</div>
+              </div>
+              <span class="project-badge">Networking // Home Lab DNS</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">Network-Wide DNS Filtering Setup</h3>
+              </div>
+              <p class="project-desc">
+                Self-hosted local DNS resolver using AdGuard Home providing centralized ad blocking and
+                real-time query observability across every connected device.
+              </p>
+              <ul class="project-highlights">
+                <li>Hosted AdGuard Home locally and configured it as the primary DNS resolver for the home network.</li>
+                <li>Implemented network-wide ad blocking while monitoring DNS traffic for performance and reliability.</li>
+              </ul>
+              <ul class="project-tags">
+                <li>AdGuard Home</li>
+                <li>Local DNS</li>
+                <li>Network Filtering</li>
+                <li>Traffic Monitoring</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 3: MCT Hotel Booking Application -->
+          <article class="nv-card project-card reveal">
+            <div class="project-media">
+              <img
+                src="P3.png"
+                alt="MCT Hotel Booking application login and interface screen"
+                width="1920"
+                height="1080"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="project-badge">Hospitality // Booking &amp; POS</span>
+              <button
+                type="button"
+                class="project-preview-trigger"
+                data-lightbox-src="P3.png"
+                data-lightbox-title="MCT Hotel Booking Application — Interface Preview"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <polyline points="9 21 3 21 3 15"></polyline>
+                  <line x1="21" y1="3" x2="14" y2="10"></line>
+                  <line x1="3" y1="21" x2="10" y2="14"></line>
+                </svg>
+                <span>Inspect</span>
+              </button>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">MCT Hotel Booking Application</h3>
+              </div>
+              <p class="project-desc">
+                A room reservation and checkout system that automates stay-duration billing, room
+                selection, and transparent receipt generation.
+              </p>
+              <ul class="project-highlights">
+                <li>Created automated fee calculation, room selection, and itemized receipt generation workflows.</li>
+                <li>Implemented total cost computation supporting credit cards, digital wallets, and other payment methods.</li>
+              </ul>
+              <ul class="project-tags">
+                <li>Automated Billing</li>
+                <li>Booking Engine</li>
+                <li>Multi-Payment Checkout</li>
+                <li>Receipt Generation</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 4: Archer Executive Bank (AEX Bank) -->
+          <article class="nv-card project-card reveal">
+            <div class="project-media">
+              <img
+                src="P1.gif"
+                alt="Archer Executive Bank (AEX Bank) application demonstration"
+                width="682"
+                height="450"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="project-badge">Fintech // Academic Project</span>
+              <button
+                type="button"
+                class="project-preview-trigger"
+                data-lightbox-src="P1.gif"
+                data-lightbox-title="Archer Executive Bank (AEX Bank) — Interactive Demo"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <polyline points="9 21 3 21 3 15"></polyline>
+                  <line x1="21" y1="3" x2="14" y2="10"></line>
+                  <line x1="3" y1="21" x2="10" y2="14"></line>
+                </svg>
+                <span>Inspect</span>
+              </button>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">Archer Executive Bank (AEX Bank)</h3>
+              </div>
+              <p class="project-desc">
+                An online banking application designed for secure account access, core financial
+                transactions, and immediate balance transparency.
+              </p>
+              <ul class="project-highlights">
+                <li>Developed secure user authentication and credential login workflows.</li>
+                <li>Integrated real-time transaction and account activity updates.</li>
+              </ul>
+              <ul class="project-tags">
+                <li>Authentication</li>
+                <li>Transaction Ledger</li>
+                <li>Real-Time Updates</li>
+                <li>Banking System</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="nv-card github-banner reveal">
+          <div>
+            <h3>Want to explore more code &amp; experiments?</h3>
+            <p>Browse my repositories, academic builds, and ongoing development work on GitHub.</p>
+          </div>
+          <a href="https://github.com/JetZ-Mendoza/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <span>Visit GitHub Profile</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline Section -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">04 // Experience &amp; Leadership</div>
+          <h2 class="section-title">Leadership &amp; Technical Operations</h2>
+          <div class="section-rule"></div>
+        </div>
+
+        <div class="timeline">
+          <article class="nv-card timeline-item reveal">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <div class="timeline-top">
+              <div>
+                <h3 class="timeline-role">Director of Development</h3>
+                <div class="timeline-org">AWS Archer's Cloud Club · DLSU Manila</div>
+              </div>
+              <div class="timeline-meta">
+                <span class="date-badge">Oct 2025 – Sep 2026</span>
+              </div>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Lead development initiatives and collaborate with cross-functional student teams to design end-to-end cloud and software solutions.</li>
+            </ul>
+          </article>
+
+          <article class="nv-card timeline-item reveal">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <div class="timeline-top">
+              <div>
+                <h3 class="timeline-role">Assistant Vice President for Logistics</h3>
+                <div class="timeline-org">DLSU ACCESS (Association of Computer Engineering Students) · DLSU Manila</div>
+              </div>
+              <div class="timeline-meta">
+                <span class="date-badge">Nov 2024 – Aug 2025</span>
+              </div>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Oversaw technological equipment management and audio-visual troubleshooting for organizational events.</li>
+              <li>Led a logistics team in coordinating with event organizers, ensuring seamless technical support in high-pressure environments.</li>
+            </ul>
+            <ul class="event-chips" aria-label="Key Events Managed">
+              <li>Ignite: Bytes &amp; Boards 2025</li>
+              <li>Dyson × DLSU: Elevate Seminar</li>
+              <li>Ctrl + Alt + Dispose</li>
+              <li>ACCESS the Matrix: AIoT</li>
+              <li>ACCESS Under the Sea</li>
+            </ul>
+          </article>
+
+          <article class="nv-card timeline-item reveal">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <div class="timeline-top">
+              <div>
+                <h3 class="timeline-role">Documentation Officer</h3>
+                <div class="timeline-org">DLSU Badminton Society (BADSOC) · DLSU Manila</div>
+              </div>
+              <div class="timeline-meta">
+                <span class="date-badge">Oct 2024 – Aug 2025</span>
+              </div>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Managed organizational documentation, records, and post-activity reports for society events and meetings.</li>
+            </ul>
+          </article>
+
+          <article class="nv-card timeline-item reveal">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <div class="timeline-top">
+              <div>
+                <h3 class="timeline-role">Work Immersion Trainee</h3>
+                <div class="timeline-org">Creotec Philippines Inc.</div>
+              </div>
+              <div class="timeline-meta">
+                <span class="date-badge">Feb 2022 – Mar 2022</span>
+              </div>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Completed technical work immersion gaining foundational hands-on exposure to industry engineering and operational workflows.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">05 // Education &amp; Certifications</div>
+          <h2 class="section-title">Academic Background &amp; Credentials</h2>
+          <div class="section-rule"></div>
+        </div>
+
+        <div class="education-grid">
+          <article class="nv-card edu-card reveal">
+            <span class="date-badge" style="width: fit-content;">Sep 2022 – Dec 2027</span>
+            <h3>Bachelor of Science in Computer Engineering</h3>
+            <div class="edu-school">De La Salle University — Manila</div>
+            <p>
+              Undergraduate studies combining computer architecture, embedded systems, computer
+              networks, cloud technologies, and software engineering.
+            </p>
+          </article>
+
+          <article class="nv-card edu-card reveal">
+            <span class="date-badge" style="width: fit-content;">July 2020 – July 2022</span>
+            <h3>Senior High School — STEM Strand</h3>
+            <div class="edu-school">Mapúa University — Makati Campus</div>
+            <p>
+              Science, Technology, Engineering, and Mathematics track building core analytical and
+              engineering foundations.
+            </p>
+            <span class="honors-badge">★ Graduated with Honors</span>
+          </article>
+        </div>
+
+        <article class="nv-card cert-card reveal">
+          <div class="cert-info">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </div>
+            <div>
+              <h3>Artificial Intelligence Fundamentals</h3>
+              <p>IBM · Verified Certification</p>
+            </div>
+          </div>
+          <div class="cert-meta">
+            <span class="date-badge">Dec 2025</span>
+            <a
+              href="https://www.credly.com/badges/8786088c-c149-4ae9-a0ea-f611e0d37e60/linked_in_profile"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="honors-badge"
+            >
+              ✓ Verify on Credly ↗
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">06 // Initialize Connection</div>
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="section-rule"></div>
+        </div>
+
+        <div class="nv-card contact-shell reveal">
+          <div class="contact-copy">
+            <h3>Let's Build Something Impactful</h3>
+            <p>
+              Whether you're hiring for a software engineering or IT project coordination role,
+              planning a technical collaboration, or just want to connect about cloud and systems
+              engineering—my inbox is open.
+            </p>
+            <div class="location-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Pasig City, Metro Manila, Philippines</span>
+            </div>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-tile">
+              <div class="contact-tile-head">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <span>Email</span>
+              </div>
+              <div class="contact-tile-val">markjeztercm@gmail.com</div>
+              <div class="contact-tile-actions">
+                <a href="mailto:markjeztercm@gmail.com" class="mini-action">Send Mail</a>
+                <button type="button" class="mini-action" data-copy-email="markjeztercm@gmail.com">Copy</button>
+              </div>
+            </div>
+
+            <a href="https://github.com/JetZ-Mendoza/" target="_blank" rel="noopener noreferrer" class="contact-tile">
+              <div class="contact-tile-head">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0.5C5.37 0.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.6-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63 0.5 12 0.5z"/>
+                </svg>
+                <span>GitHub</span>
+              </div>
+              <div class="contact-tile-val">github.com/JetZ-Mendoza</div>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">View repositories →</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/mark-jester-mendoza-a9413033a/" target="_blank" rel="noopener noreferrer" class="contact-tile">
+              <div class="contact-tile-head">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+                </svg>
+                <span>LinkedIn</span>
+              </div>
+              <div class="contact-tile-val">Mark Jester Mendoza</div>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Connect professionally →</span>
+            </a>
+
+            <div class="contact-tile">
+              <div class="contact-tile-head">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                </svg>
+                <span>Resume &amp; CV</span>
+              </div>
+              <div class="contact-tile-val">Resume (2p) · Full CV (3p)</div>
+              <div class="contact-tile-actions" style="flex-wrap: wrap;">
+                <a href="resume.html" class="mini-action">Resume</a>
+                <a href="resume.html?doc=cv" class="mini-action">Full CV</a>
+                <a href="Resume%20(2).pdf" download="Mark_Jester_Mendoza_Resume.pdf" class="mini-action">↓ Resume</a>
+                <a href="CV.pdf" download="Mark_Jester_Mendoza_CV.pdf" class="mini-action">↓ CV</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Mark Jester C. Mendoza — Engineered with precision.</p>
+      <div class="footer-links">
+        <a href="#hero">Top</a>
+        <a href="#projects">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="https://github.com/JetZ-Mendoza/" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </div>
-  </section>
+  </footer>
 
+  <!-- Back to Top -->
+  <button id="back-to-top" type="button" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
 
-  
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Project Image Lightbox Modal -->
+  <div class="lightbox" id="project-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-dialog">
+      <div class="lightbox-bar">
+        <span class="lightbox-title" id="lightbox-title">Project Preview</span>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox-media">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+    </div>
+  </div>
+
   <script src="script.js"></script>
-  
 </body>
 </html>

@@ -3,59 +3,144 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Resume</title>
+  <title>Resume &amp; CV | Mark Jester C. Mendoza</title>
+  <meta name="description" content="Resume and full Curriculum Vitae of Mark Jester C. Mendoza — BS Computer Engineering student at De La Salle University.">
+  <meta name="theme-color" content="#76B900">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <style>
-    body {
-      background: #0a0a0a;
-      color: white;
-      font-family: Arial, sans-serif;
-      text-align: center;
-      padding-top: 40px;
-    }
-
-    .resume-container {
-      width: 90%;
-      max-width: 900px;
-      margin: auto;
-      border: 2px solid #55ff33;
-      border-radius: 12px;
-      overflow: hidden;
-      box-shadow: 0 0 20px #55ff33;
-    }
-
-    iframe {
-      width: 100%;
-      height: 90vh;
-      border: none;
-    }
-
-    a.back {
-      display: inline-block;
-      margin-top: 25px;
-      padding: 12px 25px;
-      color: #55ff33;
-      border: 2px solid #55ff33;
-      border-radius: 30px;
-      text-decoration: none;
-      transition: 0.3s;
-    }
-
-    a.back:hover {
-      background: #55ff33;
-      color: black;
-    }
-  </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to resume</a>
+  <div id="scroll-progress" aria-hidden="true"></div>
 
-  <h1>My Resume</h1>
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Mark Jester Mendoza Home">
+        <span class="brand-mark">JM</span>
+        <span>Jester Mendoza<span class="brand-sub">//CpE</span></span>
+      </a>
 
-  <div class="resume-container">
-    <iframe src="resume.pdf"></iframe>
-  </div>
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
 
-  <a href="index.html" class="back">Back to Home</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#skills">Skills</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          <li><a href="index.html#experience">Experience</a></li>
+          <li><a href="index.html#education">Education</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="resume.html" class="nav-resume-btn active" aria-current="page">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
+  <main id="main-content" class="resume-page">
+    <div class="container">
+      <div class="resume-toolbar">
+        <div>
+          <div class="section-eyebrow">DOCUMENTS // RESUME &amp; CURRICULUM VITAE</div>
+          <h1 class="section-title">Mark Jester C. Mendoza — Resume &amp; CV</h1>
+        </div>
+
+        <div class="resume-actions">
+          <a href="index.html" class="btn btn-ghost">← Back to Portfolio</a>
+          <a id="doc-fullscreen-btn" href="Resume%20(2).pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <span>Open Fullscreen</span>
+          </a>
+          <a id="doc-download-btn" href="Resume%20(2).pdf" download="Mark_Jester_Mendoza_Resume.pdf" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span id="doc-download-label">Download Resume PDF</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Switch between Resume and full CV">
+        <button
+          type="button"
+          class="filter-btn active"
+          data-doc="resume"
+          data-src="Resume%20(2).pdf"
+          data-filename="Mark_Jester_Mendoza_Resume.pdf"
+          data-label="Download Resume PDF"
+          data-aria="Mark Jester C. Mendoza Resume PDF"
+          aria-pressed="true"
+        >
+          Resume (2-Page)
+        </button>
+        <button
+          type="button"
+          class="filter-btn"
+          data-doc="cv"
+          data-src="CV.pdf"
+          data-filename="Mark_Jester_Mendoza_CV.pdf"
+          data-label="Download CV PDF"
+          data-aria="Mark Jester C. Mendoza Full Curriculum Vitae PDF"
+          aria-pressed="false"
+        >
+          Full CV (3-Page)
+        </button>
+      </div>
+
+      <div class="resume-summary-strip">
+        <div class="telemetry-item">
+          <div class="telemetry-value">BS Computer Engineering</div>
+          <div class="telemetry-label">Sep 2022 – Dec 2027 · DLSU Manila</div>
+        </div>
+        <div class="telemetry-item">
+          <div class="telemetry-value">IBM AI Fundamentals</div>
+          <div class="telemetry-label">Certified · Dec 2025</div>
+        </div>
+        <div class="telemetry-item">
+          <div class="telemetry-value">Pasig, Metro Manila</div>
+          <div class="telemetry-label">Seeking SWE / IT Internships</div>
+        </div>
+      </div>
+
+      <div class="resume-frame-wrap">
+        <object id="doc-object" class="resume-object" data="Resume%20(2).pdf#view=FitH" type="application/pdf" aria-label="Mark Jester C. Mendoza Resume PDF">
+          <div class="resume-fallback">
+            <p>Your browser does not display embedded PDF files inline.</p>
+            <a id="doc-fallback-download" href="Resume%20(2).pdf" download="Mark_Jester_Mendoza_Resume.pdf" class="btn btn-primary">Download Resume PDF</a>
+          </div>
+        </object>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Mark Jester C. Mendoza — Engineered with precision.</p>
+      <div class="footer-links">
+        <a href="index.html">Portfolio</a>
+        <a href="https://github.com/JetZ-Mendoza/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/mark-jester-mendoza-a9413033a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
